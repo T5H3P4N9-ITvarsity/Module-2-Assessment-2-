@@ -17,6 +17,10 @@ body{
   color:#222;
   -webkit-font-smoothing:antialiased;
 }
+h1{
+  margin: 0;
+  padding: 0;
+}
 
 .site-header{
   background:var(--blue);
@@ -110,11 +114,11 @@ body{
 }
 
 .container{
-  margin-top:170px;
+  
   max-width:var(--max-width);
   margin:14px auto;
   padding:0 12px 40px;
-  margin-top: 160px;
+  margin-top: 170px;
   padding-bottom:50px;
 }
 
