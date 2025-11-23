@@ -120,7 +120,7 @@ body{
 
 .container-view{
   margin-top:170px;
-  height: 100vh;
+  height: 80%;
   max-width:var(--max-width);
   margin:14px auto;
   padding:0 12px 40px;
